@@ -1,0 +1,218 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs,amsmath,threeparttable,graphicx}
+\usepackage[hidelinks]{hyperref}
+\title{Group loyalty and support for redistribution:\\ Luttmer (2001) revisited, and who gains from fiscal redistribution}
+\author{}
+\date{November 28, 2026}
+\begin{document}
+\maketitle
+
+\section*{Part 1: Luttmer's welfare recipiency}
+\subsection*{Summary}
+\begin{itemize}
+\item \textbf{Luttmer's period (GSS 1973--94).} Our version of his regression reproduces his two headline numbers: exposure effect $-3.89$ (s.e.\ 2.01) against his $-3.8$ (tract) and $-4.2$ (state); own-race bias 5.86 (1.52) against his 5.8 at both levels (Table 1, first three columns). The composition differs: in our estimates the own-race bias comes from Black respondents supporting welfare more where there are more Black recipients ($+7.05$), while Luttmer's comes from non-Black respondents supporting it less where there are more Black recipients ($-6.7$).
+\item \textbf{Recent period.} After welfare reform, Luttmer's two effects are gone. GSS 1996--2022: own-race bias $-0.61$ (1.44), exposure effect $0.61$ (1.69). ANES 1996--2024: the own-race bias changes sign, $-2.73$ (1.15; $p=0.08$ when clustered by state), mostly from non-Black respondents; exposure effect $1.16$ (1.28).
+% previous (Black / Hispanic / other), until 2026-11-28:
+% \item \textbf{Hispanics.} With Black, Hispanic and other (mostly white) recipients and respondents, there is no Hispanic own-group bias (GSS $-0.84$; ANES $+0.59$ and $+0.67$; none significant). There is a cross-group pattern. Hispanic respondents support welfare less where there are more ``other'' recipients (GSS $-5.0^{*}$; ANES $-5.4^{***}$, $-5.6^{***}$). White and other respondents support it less where there are more Hispanic recipients (ANES $-2.4^{**}$; with the poor-population proxy, GSS $-2.6^{**}$ and ANES $-1.7^{**}$ to $-1.9^{***}$). Today's analogue of Luttmer's out-group effect involves Hispanic recipients rather than Black recipients.
+\item \textbf{Three groups: white, Black, other} (``other'' is Hispanic, Asian and all else; Table 2). The own-group bias again appears in 1973--94 (7.26, s.e.\ 3.08), from Black respondents (15.53); white respondents show little (1.57). It does not survive afterwards: GSS 1996--2022 $-0.12$ (1.93), ANES 1996--2024 $-1.73$ (0.94). White respondents in the GSS ($-8.47^{**}$) and Black respondents in ANES ($-4.69^{**}$) are now \emph{less} supportive where more recipients are from their own group. The most consistent cross effect is that ``other'' respondents support welfare less where there are more white recipients (negative in all three samples; ANES $-6.97^{***}$). White respondents show no negative reaction to Black recipients in any sample. With the poor-population proxy, ANES whites support welfare less where there are more poor ``others'' ($-1.91^{***}$; Table 4).
+\end{itemize}
+
+\subsection*{Design}
+\textbf{Luttmer (2001, \emph{JPE} 109(3)).} GSS 1973--94, about 18,800 respondents. Support for welfare spending (NATFARE) is coded 0 (too much), $\tfrac12$ (about right), 1 (too little). The specification is
+\[
+\text{Y}_{ikt}=\sum_{g}\sum_{r}\theta_{gr}\,\frac{\text{recipients}^{g}_{kt}}{\text{population}_{kt}}\,\mathbf{1}[i\in r]+X_i\beta+Z_{kt}\gamma+\delta_k+\delta_t+\varepsilon_{ikt},
+\]
+with recipient groups $g$ and respondent groups $r$ (Black, non-Black). It includes metro-area and year fixed effects; standard errors are clustered by metro area $\times$ year. Recipiency is a census proxy, the race-specific poverty rate $\times$ the single-mother rate, built at tract, metro-area and state level.
+
+\textbf{Here.}
+\begin{itemize}
+\item \emph{Areas.} Public geography only: GSS census division of residence (9 divisions, 1972--2022) and ANES state.
+\item \emph{Outcomes.} GSS NATFARE, 1973--2022. ANES ``federal spending on welfare programs'' (VCF0894), coded 0 / $\tfrac12$ / 1 as in Luttmer; asked from 1992, used here for 1996--2024 to match the GSS post-reform period.
+\item \emph{Recipiency.} Persons in group $g$ living in a household with public-assistance income (AFDC/\allowbreak TANF, general assistance), divided by the area's total population. Source: IPUMS USA, 1970, 1980, 1990, 2000 censuses and ACS 2005--2023 every 2--3 years, interpolated linearly between sample years. SSI is included in 1970--80 and reported separately afterwards. The national rate falls from about 9\% (1980--90) to 3\% (2005--23). The Hispanic share of recipients rises from 9\% (1970) to 27\% (2023).
+\item \emph{Alternative proxy (Tables 3--4).} Poor persons (family income below the poverty line) by group, divided by population.
+\item \emph{Controls.} Respondent group dummies; area shares of Black (three groups: Black and other) residents $\times$ respondent group; income quintile; education; age and age$^2$; sex; marital status; household size and children (GSS only). The state's maximum benefit is not included.
+\item \emph{Estimation.} Unweighted, as in Luttmer. Standard errors are clustered by area $\times$ year; $p$-values clustered by area (9 divisions, 51 states) are reported for the own-group bias.
+\end{itemize}
+
+\textbf{Summary effects.} Two-group tables use Luttmer's decomposition (his Table 3 and footnote 3). Write $\omega_{gr}$ for the effect of group-$g$ recipients on group-$r$ respondents, and decompose $\omega_{BB}=E+O+b_{\text{rec}}+b_{\text{resp}}$, $\omega_{BN}=E+b_{\text{rec}}$, $\omega_{NB}=E+b_{\text{resp}}$, $\omega_{NN}=E+O$. This gives the exposure effect $E=(\omega_{BN}+\omega_{NB}+\omega_{NN}-\omega_{BB})/2$, the own-race bias $O=(\omega_{BB}+\omega_{NN})/2-(\omega_{BN}+\omega_{NB})/2$, the Black recipient effect $b_{\text{rec}}=(\omega_{BB}+\omega_{BN})/2-(\omega_{NB}+\omega_{NN})/2$ and the Black respondent effect $b_{\text{resp}}=(\omega_{BB}+\omega_{NB})/2-(\omega_{BN}+\omega_{NN})/2$. Three-group tables report the own-group bias (mean of own-group effects minus mean of other-group effects), the same bias for each respondent group (own-group recipients minus the mean of the two other groups), and the mean of the nine effects; Luttmer's decomposition has no direct three-group analogue. Coefficients are per unit of recipiency share; multiply by 0.01 for a 1-percentage-point increase.
+
+% \textbf{Groups.} Two-group tables: Black versus non-Black (Hispanics are non-Black), as in Luttmer. Three-group tables: Black, Hispanic (non-Black), other (white non-Hispanic and other races). The GSS asks Hispanic origin from 2000 only, so the GSS three-group sample is 2000--22.
+\textbf{Groups.} Two-group tables (1 and 3): Black versus non-Black (Hispanics are non-Black), as in Luttmer. Three-group tables (2 and 4): white non-Hispanic, Black (non-Hispanic recipients), and other (Hispanic, Asian and all else). ANES respondents are grouped the same way. The GSS asks Hispanic origin from 2000 only: before then Hispanic respondents are classified by race, mostly as white. Only 360 ``other'' respondents are in the GSS 1973--94 sample.
+
+\begin{table}[p]\centering
+\caption{Black / non-Black, as in Luttmer: by period}
+\begin{threeparttable}\small
+\setlength{\tabcolsep}{2pt}\scriptsize\input{tables/luttmer_tab_two.tex}
+\begin{tablenotes}\footnotesize
+\item Outcome: support for welfare spending (0 / $\tfrac12$ / 1). ``Black recip.\ $\times$ Black resp.'' is $\omega_{BB}$, the effect of the Black-recipient share of the population on Black respondents' support, per unit. Columns 1--2: published estimates from Luttmer (2001, \emph{Journal of Political Economy} 109(3): 500--528), GSS 1973--94, $N=18{,}764$: Table 2 (tract coefficients) and Table 4 rows 1 (tract) and 3 (state); MSA and year fixed effects; standard errors clustered by MSA $\times$ year; stars computed from his estimates and standard errors. Luttmer does not report the state-level coefficients, only the four summary effects. Columns 3--5: GSS areas are census divisions, ANES areas are states; area and year fixed effects and controls as in the text; standard errors clustered by area $\times$ year. $^{***}p<0.01$, $^{**}p<0.05$, $^{*}p<0.1$.
+\end{tablenotes}\end{threeparttable}
+\end{table}
+
+% previous version, until 2026-11-28:
+% \begin{table}[p]\centering
+% \caption{Black / Hispanic / other}
+% \begin{threeparttable}\small
+% \input{tables/luttmer_tab_three.tex}
+% \begin{tablenotes}\footnotesize
+% \item As Table 1, with three recipient groups and three respondent groups. ``Other'' is white non-Hispanic and other non-Black, non-Hispanic races. ``Black recip.\ $\times$ non-Black resp.'' here means Black recipients $\times$ other respondents.
+% \end{tablenotes}\end{threeparttable}
+% \end{table}
+\begin{table}[p]\centering
+\caption{White / Black / other}
+\begin{threeparttable}\footnotesize\renewcommand{\arraystretch}{0.85}
+\input{tables/luttmer_tab_wbx.tex}
+\begin{tablenotes}\scriptsize
+\item Outcome: support for welfare spending (0 / $\tfrac12$ / 1). ``$a \rightarrow b$'': effect, per unit, of group-$a$ recipients as a share of the population on group-$b$ respondents. Own-group bias: mean of own-group effects minus mean of other-group effects; by respondent group, own-group recipients minus the mean of the two other groups. Area and year fixed effects, area shares Black and other $\times$ respondent group, and controls as in the text. GSS areas are census divisions, ANES areas states. Standard errors clustered by area $\times$ year; $^{***}p<0.01$, $^{**}p<0.05$, $^{*}p<0.1$; $^{\dagger}$ also $p<0.05$ clustered by area.
+\end{tablenotes}\end{threeparttable}
+\end{table}
+
+\begin{table}[p]\centering
+\caption{Alternative proxy, poor persons by group / population: Black / non-Black}
+\begin{threeparttable}\small
+\setlength{\tabcolsep}{3pt}\footnotesize\input{tables/luttmer_tab_poor_two.tex}
+\begin{tablenotes}\footnotesize
+\item As Table 1, with the poor population of each group (family income below the poverty line) in place of public-assistance recipients. Luttmer's columns are repeated for reference (his proxy, not the poverty share).
+\end{tablenotes}\end{threeparttable}
+\end{table}
+
+% previous version, until 2026-11-28:
+% \begin{table}[p]\centering
+% \caption{Alternative proxy, poor persons by group / population: Black / Hispanic / other}
+% \begin{threeparttable}\small
+% \input{tables/luttmer_tab_poor_three.tex}
+% \begin{tablenotes}\footnotesize
+% \item As Table 2, with the poor population of each group in place of public-assistance recipients.
+% \end{tablenotes}\end{threeparttable}
+% \end{table}
+\begin{table}[p]\centering
+\caption{Alternative proxy, poor persons by group / population: White / Black / other}
+\begin{threeparttable}\footnotesize\renewcommand{\arraystretch}{0.85}
+\input{tables/luttmer_tab_wbx_poor.tex}
+\begin{tablenotes}\scriptsize
+\item As Table 2, with the poor population of each group (family income below the poverty line) in place of public-assistance recipients.
+\end{tablenotes}\end{threeparttable}
+\end{table}
+
+\subsection*{Caveats}
+\begin{itemize}
+\item \emph{Geography.} With 9 divisions, GSS identification comes from differential changes across divisions between censuses. Luttmer's preferred variation is within metro areas (tracts). His state-level estimates are the closest comparison: exposure $-4.2$ (3.1), own-race bias 5.8 (2.1).
+\item \emph{Welfare reform.} After 1996 recipiency is about a third of its earlier level, so there is less variation. The meaning of ``welfare'' in the survey question also changed with TANF.
+\item \emph{Recipiency measure.} Public-assistance receipt is measured directly from the microdata, not with Luttmer's proxy. The poverty proxy gives the same qualitative pattern: own-race bias in 1973--94 (3.78, s.e.\ 1.53); none afterwards.
+\end{itemize}
+
+\clearpage
+\section*{Part 2: Who gains from fiscal redistribution}
+Luttmer's recipients are welfare recipients. Here the same design uses each group's \emph{net fiscal position}: transfers received minus taxes paid.
+
+\textbf{Measure.} CPS March supplement (IPUMS CPS), incomes 1991--2025. Household net position = transfers (Social Security, SSI, welfare, unemployment insurance, workers' compensation, veterans' payments, food stamps, heating aid) minus federal income tax after credits, state income tax and the employee payroll tax (Census tax model). For incomes before 2004, federal tax is net of the earned income credit only. Medicare and Medicaid are not included. A household is a net recipient if its net position is positive. Two measures by area and year, as centred three-year means:
+\begin{itemize}
+\item \emph{Share of residents:} persons of group $g$ in net-recipient households / area population. This is the closest analogue of Luttmer's recipiency rate.
+\item \emph{Net dollars:} net transfers going to members of group $g$ (household net per member) per area resident, relative to national household income per person that year. Negative values are net payments.
+\end{itemize}
+% Groups are race (white non-Hispanic, Black non-Hispanic, all others, as in Part 1) or age (under 40, 40--64, 65 and over).
+Groups are white non-Hispanic, Black non-Hispanic, Hispanic (any race) and other non-Hispanic (Asian, American Indian, multiracial).
+
+\textbf{Regressions.} Support on the sixteen (recipient group $\times$ respondent group) measures, area and year fixed effects, area group shares $\times$ respondent group, area unemployment rate and log relative income, and individual controls (no household size in the GSS). Unweighted. ANES: federal spending on welfare (0 / $\tfrac12$ / 1) and government guarantee of jobs and living standards (7 points), by state, 1992--2024. GSS: welfare spending, reduce income differences (EQWLTH) and help the poor (HELPPOOR), by census division, 1993--2022 (by race: 2000--22). The own-group bias and mean effect are defined as in the three-group tables of Part 1, extended to four groups.
+
+\begin{table}[h]\centering
+\caption{Share of each group living in a net-recipient household, national}
+\footnotesize
+\begin{tabular}{lccccc}
+\toprule
+Income year & All & White & Black & Hispanic & Other\\
+\midrule
+1991 & 0.305 & 0.268 & 0.483 & 0.390 & 0.250\\
+2000 & 0.278 & 0.250 & 0.403 & 0.335 & 0.220\\
+2007 & 0.308 & 0.275 & 0.434 & 0.377 & 0.254\\
+2010 & 0.395 & 0.352 & 0.530 & 0.491 & 0.331\\
+2019 & 0.335 & 0.311 & 0.442 & 0.377 & 0.257\\
+2020 & 0.480 & 0.433 & 0.604 & 0.581 & 0.415\\
+2025 & 0.338 & 0.339 & 0.425 & 0.335 & 0.252\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection*{Results}
+\begin{itemize}
+\item \textbf{Own group.} There is little overall own-group bias with four groups. With the share measure no estimate is significant; with net dollars four of five are positive, none significant when clustered by area $\times$ year. White respondents show it with net dollars on ANES jobs (1.46, s.e.\ 0.50) and GSS help the poor (3.93).
+\item \textbf{Cross group.} White respondents are less supportive where more net dollars go to the ``other'' group: negative on all five outcomes ($-2.49$ to $-8.06$), significant at 5\% with both clusterings on four. There is no such response to net dollars going to Hispanics ($-0.53$ to $1.72$) and none that is clear for Black residents. The earlier result for ``others'' including Hispanics therefore comes from the non-Hispanic others, mostly Asians. That group is small, concentrated in a few states and on average a net payer, so this may reflect its incomes and taxes more than benefits. The share measure shows nothing of the kind. Hispanic respondents are less supportive where Black residents gain more, in ANES only.
+% \item \textbf{Age, own group.} No own-group bias overall. Respondents aged 40--64 show some (net dollars: ANES welfare 2.20, ANES jobs 1.68, GSS help the poor 3.46).
+% \item \textbf{Age, cross group.} Respondents under 40 are less supportive where more net dollars go to people 65 and over: negative on all five outcomes, $-2.5$ to $-3.0$ and significant with both clusterings on three. Respondents aged 40--64 are less supportive where more net dollars go to the under-40s: negative on all five, significant with both clusterings on four.
+% \item \textbf{Not specific to the other group.} Net dollars to people 65 and over also go with lower support among the 40--64s and, on some outcomes, among people 65 and over themselves. Net dollars to the under-40s also lower the under-40s' own support. The pattern depends on who receives more than on whether that is a different group, so it should not be read as conflict between age groups. Whether the young react more negatively than older respondents to money going to the old has not been tested directly.
+% \item \textbf{Mean effect.} With age groups, the mean of the nine dollar effects is negative on all five outcomes ($-0.6$ to $-2.3$). With race groups, built from the same data, it is negative but weaker (significant at 5\% on ANES jobs only). It depends on the specification.
+\item \textbf{Exposure effect.} The mean of the twelve cross-group effects, so that the mean own-group effect equals the exposure effect plus the own-group bias (the analogue of Luttmer's split, whose exact formula is for two groups; the mean of all sixteen effects equals the exposure effect plus a quarter of the bias). With net dollars it is negative on all five outcomes, as Luttmer's is, but significant at 5\% on GSS help the poor only ($-2.35$; ANES jobs $-0.78$ at 10\%). With the share measure it has no consistent sign and is never significant.
+\item \textbf{Split at 2008} (net dollars; Tables 8 and 9: ANES 1992--2008 and 2012--2024, GSS 2000--2008 and 2010--2022; a 1996 split is not possible, as the measure starts in 1991). The results above come mostly from the later period. After 2008 the exposure effect is negative and significant with both clusterings on ANES jobs ($-1.44$) and GSS help the poor ($-5.83$); white respondents show an own-group bias on the same two (2.17, 7.53) and support redistribution less where more goes to the ``other'' group (ANES jobs $-2.97$, GSS help the poor $-12.16$). Up to 2008 there is no consistent pattern on any of the three, and standard errors are much larger; ``other'' respondents number only about 230--350 per question.
+\end{itemize}
+
+\subsection*{Caveats}
+\begin{itemize}
+\item These are associations within areas over time. Transfers, taxes and attitudes can respond to the same local conditions beyond unemployment and income.
+\item There are many tests (120 cross-group effects); estimates for ``other'' respondents, a small group, are noisy, so isolated stars mean little.
+% \item Without Medicare and Medicaid, the net position of older households in particular is understated.
+\item Without Medicare and Medicaid, the net position of older and low-income households in particular is understated.
+\item The CPS under-reports some transfers, food stamps clearly so. Income years 2020--21 include pandemic payments.
+\end{itemize}
+
+\begin{table}[p]\centering
+\caption{Race groups, share of residents in net-recipient households}
+\begin{threeparttable}\scriptsize\renewcommand{\arraystretch}{0.82}
+\input{tables/netfiscal_tab_race_n.tex}
+\begin{tablenotes}\scriptsize
+\item Outcomes 0--1, higher = more support. ``$a \rightarrow b$'': effect, per unit of the measure, of group $a$'s net position in the area on group $b$'s support. Standard errors clustered by area $\times$ year in parentheses; $^{***}p<0.01$, $^{**}p<0.05$, $^{*}p<0.1$. $^{\dagger}$: $p<0.05$ when clustered by area. Bottom: respondents by group in the estimation sample, and each group's share of the area population, averaged over those respondents.
+\end{tablenotes}\end{threeparttable}
+\end{table}
+
+\begin{table}[p]\centering
+\caption{Race groups, net dollars per resident}
+\begin{threeparttable}\scriptsize\renewcommand{\arraystretch}{0.82}
+\input{tables/netfiscal_tab_race_d.tex}
+\begin{tablenotes}\scriptsize
+\item Outcomes 0--1, higher = more support. ``$a \rightarrow b$'': effect, per unit of the measure, of group $a$'s net position in the area on group $b$'s support. Standard errors clustered by area $\times$ year in parentheses; $^{***}p<0.01$, $^{**}p<0.05$, $^{*}p<0.1$. $^{\dagger}$: $p<0.05$ when clustered by area. Bottom: respondents by group in the estimation sample, and each group's share of the area population, averaged over those respondents.
+\end{tablenotes}\end{threeparttable}
+\end{table}
+
+\begin{table}[p]\centering
+\caption{Race groups, net dollars per resident: up to 2008}
+\begin{threeparttable}\scriptsize\renewcommand{\arraystretch}{0.82}
+\input{tables/netfiscal_tab_race_d_early.tex}
+\begin{tablenotes}\scriptsize
+\item As Table 7, for ANES 1992--2008 and GSS 2000--2008.
+\end{tablenotes}\end{threeparttable}
+\end{table}
+
+\begin{table}[p]\centering
+\caption{Race groups, net dollars per resident: after 2008}
+\begin{threeparttable}\scriptsize\renewcommand{\arraystretch}{0.82}
+\input{tables/netfiscal_tab_race_d_late.tex}
+\begin{tablenotes}\scriptsize
+\item As Table 7, for ANES 2012--2024 and GSS 2010--2022.
+\end{tablenotes}\end{threeparttable}
+\end{table}
+
+
+% age groups, removed 2026-11-28:
+% \begin{table}[p]\centering
+% \caption{Age groups, share of residents in net-recipient households}
+% \begin{threeparttable}\footnotesize\renewcommand{\arraystretch}{0.85}
+% \input{tables/netfiscal_tab_age_n.tex}
+% \begin{tablenotes}\scriptsize
+% \item Outcomes 0--1, higher = more support. ``$a \rightarrow b$'': effect, per unit of the measure, of group $a$'s net position in the area on group $b$'s support. Standard errors clustered by area $\times$ year in parentheses; $^{***}p<0.01$, $^{**}p<0.05$, $^{*}p<0.1$. $^{\dagger}$: $p<0.05$ when clustered by area.
+% \end{tablenotes}\end{threeparttable}
+% \end{table}
+
+% age groups, removed 2026-11-28:
+% \begin{table}[p]\centering
+% \caption{Age groups, net dollars per resident}
+% \begin{threeparttable}\footnotesize\renewcommand{\arraystretch}{0.85}
+% \input{tables/netfiscal_tab_age_d.tex}
+% \begin{tablenotes}\scriptsize
+% \item Outcomes 0--1, higher = more support. ``$a \rightarrow b$'': effect, per unit of the measure, of group $a$'s net position in the area on group $b$'s support. Standard errors clustered by area $\times$ year in parentheses; $^{***}p<0.01$, $^{**}p<0.05$, $^{*}p<0.1$. $^{\dagger}$: $p<0.05$ when clustered by area.
+% \end{tablenotes}\end{threeparttable}
+% \end{table}
+
+\clearpage
+
+\noindent\footnotesize Code, in\\
+\nolinkurl{analysis_nic/preliminary/macro_drivers/code/}: \nolinkurl{20zm_build_welfare_race.R} (recipiency), \nolinkurl{20zn_luttmer_regs.R}, \nolinkurl{20zs_luttmer_wbx.R} (Part 1); \nolinkurl{20zo_extract_cps.R}, \nolinkurl{20zp_build_netfiscal.R}, \nolinkurl{20zq_netfiscal_regs.R}, \nolinkurl{20zr_netfiscal_tables.R} (Part 2). Data: IPUMS USA (Ruggles et al.), IPUMS CPS (Flood et al.), GSS 1972--2024 cumulative file, ANES cumulative file.
+\end{document}
