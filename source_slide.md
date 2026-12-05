@@ -1,4 +1,4 @@
-# Source of each figure and table in `slides.tex`
+# Source of each figure and table in `slides_old.tex`
 
 Only slides that are live (not commented out) are listed. Slide numbers are PDF page numbers as of 2026-11-11.
 Script paths are relative to `analysis_nic/`, which is not in this repo. `paper/analysis/18_collect_exhibits.R` copies the outputs into `paper_repo/figures` and `paper_repo/tables`.
