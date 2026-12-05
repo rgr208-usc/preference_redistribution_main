@@ -28,7 +28,9 @@
 \defcitealias{bolton2011outside}{BSS11}
 
 % 2026-11-23 (RR): reverted to the original title; alternative (2026-11-19) -- Are the US Gradually Becoming More Pro-Redistribution? / Evidence from a Widening Age Gap
-\title[Youth and redistribution]{Why do young Americans support redistribution?}
+% \title[Youth and redistribution]{Why do young Americans support redistribution?}
+% 2026-11-28 (RR): new title
+\title[Youth and redistribution]{Is the U.S. becoming more pro-redistribution?}
 \subtitle{Survey evidence on a widening U.S. age gap}
 % Documenting a widening U.S. age gap and its drivers
 
@@ -959,30 +961,35 @@ Each item: agree strongly, agree somewhat, neither, disagree somewhat, disagree 
 %
 % \end{frame}
 
-\begin{frame}{Mixed marriage and redistribution (GSS)}
-
-\begin{table}
-    \centering
-    \setbeamerfont{caption}{size=\footnotesize}
-    \scalebox{0.79}{\parbox{\linewidth}{\centering\tiny\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{0.72}
-    \input{tables/slide_tab_mixmar_ctrl_gss.tex}}}
-\end{table}
-\vspace{-0.6em}
-{\tiny Mixed-marriage rate: share of married people in the respondent's current census region whose spouse is in a different group (Hispanic; NH white, Black, Asian, other), IPUMS USA 1960--2023, mean over ages 10--19 (cols.\ 1--3) or 0--19 (cols.\ 4--6). Controls: urban share and top-10\% income share (Frank--Sommeiller--Price) of the region at ages 10--19; recession shock: $\geq$1 year of regional real income growth below the 1929--2018 10th percentile at ages 18--25 (Giuliano--Spilimbergo, BEA to 2024).\par}
-
-\end{frame}
+% 2026-11-27 (RR): current-division slide dropped, only the division grown up in is kept
+% \begin{frame}{Mixed marriage and redistribution (GSS, census divisions)}
+% 
+% \begin{table}
+%     \centering
+%     \setbeamerfont{caption}{size=\footnotesize}
+%     \scalebox{0.79}{\parbox{\linewidth}{\centering\tiny\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{0.72}
+% %\input{tables/slide_tab_mixmar_ctrl_gss.tex}}}   % 4 regions, until 2026-11-27
+%     \input{tables/slide_tab_mixmar_ctrl_gssdiv.tex}}}
+% \end{table}
+% \vspace{-0.6em}
+% % {\tiny Mixed-marriage rate: share of married people in the respondent's current census region whose spouse is in a different group (Hispanic; NH white, Black, Asian, other), IPUMS USA 1960--2023, mean over ages 10--19 (cols.\ 1--3) or 0--19 (cols.\ 4--6). Controls: urban share and top-10\% income share (Frank--Sommeiller--Price) of the region at ages 10--19; recession shock: $\geq$1 year of regional real income growth below the 1929--2018 10th percentile at ages 18--25 (Giuliano--Spilimbergo, BEA to 2024).\par}
+% {\tiny Census division (9; REGION\_7222, GSS 1972--2022: the 2024 release has 4 regions only). Mixed-marriage rate: share of married people in the respondent's current census division whose spouse is in a different group (Hispanic; NH white, Black, Asian, other), IPUMS USA 1960--2023, mean over ages 10--19 (cols.\ 1--3) or 0--19 (cols.\ 4--6). Controls: urban share and top-10\% income share (Frank--Sommeiller--Price) of the division at ages 10--19; recession shock: $\geq$1 year of division real income growth below the 1929--2018 10th percentile at ages 18--25 (Giuliano--Spilimbergo, BEA to 2024). 9 division clusters.\par}
+% 
+% \end{frame}
 
 
 % 2026-11-19 (RR): GSS with the region the respondent grew up in (REG16, region at 16), 20x_mixmar_deck_controls.R
-\begin{frame}{Mixed marriage and redistribution (GSS, region grown up in)}
+\begin{frame}{Mixed marriage and redistribution (GSS, division grown up in)}
 
 \begin{table}
     \centering
     \scalebox{0.79}{\parbox{\linewidth}{\centering\tiny\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{0.72}
-    \input{tables/slide_tab_mixmar_ctrl_gss16.tex}}}
+%\input{tables/slide_tab_mixmar_ctrl_gss16.tex}}}   % 4 regions, until 2026-11-27
+    \input{tables/slide_tab_mixmar_ctrl_gssdiv16.tex}}}
 \end{table}
 \vspace{-0.6em}
-{\tiny Region at 16 (REG16, GSS cumulative file): census region the respondent lived in at age 16; US-raised respondents only (84\% still live there). Mixed-marriage rate: share of married people in that region whose spouse is in a different group (Hispanic; NH white, Black, Asian, other), IPUMS USA 1960--2023, mean over ages 10--19 (cols.\ 1--3) or 0--19 (cols.\ 4--6). Controls: urban share and top-10\% income share of the region at ages 10--19; recession shock: $\geq$1 year of regional real income growth below the 1929--2018 10th percentile at ages 18--25 (Giuliano--Spilimbergo, BEA to 2024). 4 region clusters.\par}
+% {\tiny Region at 16 (REG16, GSS cumulative file): census region the respondent lived in at age 16; US-raised respondents only (84\% still live there). Mixed-marriage rate: share of married people in that region whose spouse is in a different group (Hispanic; NH white, Black, Asian, other), IPUMS USA 1960--2023, mean over ages 10--19 (cols.\ 1--3) or 0--19 (cols.\ 4--6). Controls: urban share and top-10\% income share of the region at ages 10--19; recession shock: $\geq$1 year of regional real income growth below the 1929--2018 10th percentile at ages 18--25 (Giuliano--Spilimbergo, BEA to 2024). 4 region clusters.\par}
+{\tiny Division at 16 (REG16\_7222, GSS 1972--2022): census division (9) the respondent lived in at age 16; US-raised respondents only (79\% still live there). Mixed-marriage rate: share of married people in that division whose spouse is in a different group (Hispanic; NH white, Black, Asian, other), IPUMS USA 1960--2023, mean over ages 10--19 (cols.\ 1--3) or 0--19 (cols.\ 4--6). Controls: urban share and top-10\% income share of the division at ages 10--19; recession shock at ages 18--25 (Giuliano--Spilimbergo, BEA to 2024). 9 division clusters.\par}
 
 \end{frame}
 
@@ -1068,32 +1075,81 @@ Each item: agree strongly, agree somewhat, neither, disagree somewhat, disagree 
 \end{frame}
 
 
-% 2026-11-18 (RR): GSS exposure of whites to non-whites (analysis_nic/preliminary/macro_drivers/code/20s_build_segregation.R, 20t_segregation_regs.R)
-\begin{frame}{Exposure to non-whites and redistribution (GSS)}
-
-\begin{table}
-    \centering
-    \setbeamerfont{caption}{size=\footnotesize}
-    \scalebox{0.85}{\parbox{\linewidth}{\centering\tiny\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{0.72}
-    \input{tables/slide_tab_expo_gss.tex}}}
-\end{table}
-\vspace{-0.4em}
-{\tiny Exposure of whites to non-whites: non-white share of the average white non-Hispanic's county in the respondent's current census region, county data 1960--2024 (Census estimates, NHGIS), mean over ages 10--19 (cols.\ 1--3) or 0--19 (cols.\ 4--6). Controls: urban share and top-10\% income share of the region at ages 10--19; recession shock at ages 18--25 (as on the mixed-marriage slides). \% rows: cohort-FE columns only. 4 region clusters.\par}
-
-\end{frame}
-
-
-% 2026-11-23 (RR): GSS exposure with the region at 16 (20t_segregation_regs.R)
-\begin{frame}{Exposure to non-whites and redistribution (GSS, region grown up in)}
+% 2026-11-27 (RR): exposure split into Blacks and non-Black non-whites (analysis_nic/preliminary/macro_drivers/code/20zj_build_expo_black.R, 20zk_expo_black_regs.R)
+\begin{frame}{Exposure to Blacks vs.\ other non-whites (ANES)}
 
 \begin{table}
     \centering
     \setbeamerfont{caption}{size=\footnotesize}
     \scalebox{0.82}{\parbox{\linewidth}{\centering\tiny\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{0.72}
-    \input{tables/slide_tab_expo_gss16.tex}}}
+    \input{tables/slide_tab_expob_anes.tex}}}
 \end{table}
 \vspace{-0.4em}
-{\tiny Region at 16 (REG16, GSS cumulative file): census region the respondent lived in at age 16; US-raised respondents only (83\% still live there). Exposure of whites to non-whites: non-white share of the average white non-Hispanic's county in that region, county data 1960--2024 (Census estimates, NHGIS), mean over ages 10--19 (cols.\ 1--3) or 0--19 (cols.\ 4--6). Controls: urban share and top-10\% income share of the region at ages 10--19; recession shock at ages 18--25 (as on the mixed-marriage slides). \% rows: cohort-FE columns only. 4 region clusters.\par}
+{\tiny Exposure of whites to non-whites split in two: Black share (cols.\ 1--3) and non-Black non-white share (Hispanic, Asian, other; cols.\ 4--6) of the average white non-Hispanic's county in the respondent's current state; the two add up to the exposure of the previous slide. County Black population: NHGIS 1960, SEER 1969--2024. Mean over ages 10--19. Controls: urban share and top-10\% income share of the state at ages 10--19; recession shock at ages 18--25. \% rows: cohort-FE columns only.\par}
+
+\end{frame}
+
+
+% 2026-11-18 (RR): GSS exposure of whites to non-whites (analysis_nic/preliminary/macro_drivers/code/20s_build_segregation.R, 20t_segregation_regs.R)
+% 2026-11-27 (RR): current-division slide dropped, only the division grown up in is kept
+% \begin{frame}{Exposure to non-whites and redistribution (GSS, census divisions)}
+% 
+% \begin{table}
+%     \centering
+%     \setbeamerfont{caption}{size=\footnotesize}
+%     \scalebox{0.82}{\parbox{\linewidth}{\centering\tiny\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{0.72}
+% %\input{tables/slide_tab_expo_gss.tex}}}   % 4 regions, until 2026-11-27
+%     \input{tables/slide_tab_expo_gssdiv.tex}}}
+% \end{table}
+% \vspace{-0.4em}
+% % {\tiny Exposure of whites to non-whites: non-white share of the average white non-Hispanic's county in the respondent's current census region, county data 1960--2024 (Census estimates, NHGIS), mean over ages 10--19 (cols.\ 1--3) or 0--19 (cols.\ 4--6). Controls: urban share and top-10\% income share of the region at ages 10--19; recession shock at ages 18--25 (as on the mixed-marriage slides). \% rows: cohort-FE columns only. 4 region clusters.\par}
+% {\tiny Census division (9; REGION\_7222, GSS 1972--2022: the 2024 release has 4 regions only). Exposure of whites to non-whites: non-white share of the average white non-Hispanic's county in the respondent's current census division, county data 1960--2024 (Census estimates, NHGIS), mean over ages 10--19 (cols.\ 1--3) or 0--19 (cols.\ 4--6). Controls: urban share and top-10\% income share of the division at ages 10--19; recession shock at ages 18--25 (as on the mixed-marriage slides). \% rows: cohort-FE columns only. 9 division clusters.\par}
+% 
+% \end{frame}
+
+
+% 2026-11-23 (RR): GSS exposure with the region at 16 (20t_segregation_regs.R)
+\begin{frame}{Exposure to non-whites and redistribution (GSS, division grown up in)}
+
+\begin{table}
+    \centering
+    \setbeamerfont{caption}{size=\footnotesize}
+    \scalebox{0.82}{\parbox{\linewidth}{\centering\tiny\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{0.72}
+%\input{tables/slide_tab_expo_gss16.tex}}}   % 4 regions, until 2026-11-27
+    \input{tables/slide_tab_expo_gssdiv16.tex}}}
+\end{table}
+\vspace{-0.4em}
+% {\tiny Region at 16 (REG16, GSS cumulative file): census region the respondent lived in at age 16; US-raised respondents only (83\% still live there). Exposure of whites to non-whites: non-white share of the average white non-Hispanic's county in that region, county data 1960--2024 (Census estimates, NHGIS), mean over ages 10--19 (cols.\ 1--3) or 0--19 (cols.\ 4--6). Controls: urban share and top-10\% income share of the region at ages 10--19; recession shock at ages 18--25 (as on the mixed-marriage slides). \% rows: cohort-FE columns only. 4 region clusters.\par}
+{\tiny Division at 16 (REG16\_7222, GSS 1972--2022): census division (9) the respondent lived in at age 16; US-raised respondents only (79\% still live there). Exposure of whites to non-whites: non-white share of the average white non-Hispanic's county in that division, county data 1960--2024 (Census estimates, NHGIS), mean over ages 10--19 (cols.\ 1--3) or 0--19 (cols.\ 4--6). Controls: urban share and top-10\% income share of the division at ages 10--19; recession shock at ages 18--25 (as on the mixed-marriage slides). \% rows: cohort-FE columns only. 9 division clusters.\par}
+
+\end{frame}
+
+
+% 2026-11-27 (RR): exposure split into Blacks and non-Black non-whites (analysis_nic/preliminary/macro_drivers/code/20zj_build_expo_black.R, 20zk_expo_black_regs.R)
+\begin{frame}{Exposure to Blacks vs.\ other non-whites (GSS, division grown up in)}
+
+\begin{table}
+    \centering
+    \setbeamerfont{caption}{size=\footnotesize}
+    \scalebox{0.82}{\parbox{\linewidth}{\centering\tiny\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{0.72}
+    \input{tables/slide_tab_expob_gssdiv16.tex}}}
+\end{table}
+\vspace{-0.4em}
+{\tiny Exposure of whites to non-whites split in two: Black share (cols.\ 1--3) and non-Black non-white share (Hispanic, Asian, other; cols.\ 4--6) of the average white non-Hispanic's county in the census division (9) the respondent lived in at age 16 (GSS 1972--2022, US-raised); the two add up to the exposure of the previous slide. County Black population: NHGIS 1960, SEER 1969--2024. Mean over ages 10--19. Controls: urban share and top-10\% income share of the division at ages 10--19; recession shock at ages 18--25. \% rows: cohort-FE columns only. 9 division clusters.\par}
+
+\end{frame}
+
+
+% 2026-11-27 (RR): exposure coefficient by survey period (analysis_nic/preliminary/macro_drivers/code/20zl_expo_over_time.R)
+\begin{frame}{Exposure while growing up: effect by survey period}
+
+\begin{table}
+    \centering
+    \scalebox{0.74}{\parbox{\linewidth}{\centering\tiny\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{0.75}
+    \input{tables/slide_tab_expo_period.tex}}}
+\end{table}
+\vspace{-0.4em}
+{\tiny Support for redistribution (z-scored) on exposure at ages 10--19 interacted with survey-period dummies, per 10 percentage points of the non-white (Black; non-Black non-white: Hispanic, Asian, other) share of the average white non-Hispanic's county. ``Total'': total exposure alone; ``Black and non-Black'': both components in the same regression (they sum to the total). GSS periods end in 2022 (divisions not released for 2024). Change per decade: same regressions with exposure and exposure $\times$ (survey year $-$ 2000)/10. SE clustered by state (ANES) or census division (GSS).\par}
 
 \end{frame}
 
@@ -1112,6 +1168,21 @@ Each item: agree strongly, agree somewhat, neither, disagree somewhat, disagree 
 \end{frame}
 
 
+% 2026-11-27 (RR): exposure split into Blacks and non-Black non-whites (analysis_nic/preliminary/macro_drivers/code/20zj_build_expo_black.R, 20zk_expo_black_regs.R)
+\begin{frame}{Exposure to Blacks vs.\ other non-whites (Chinoy et al.)}
+
+\begin{table}
+    \centering
+    \setbeamerfont{caption}{size=\footnotesize}
+    \scalebox{0.82}{\parbox{\linewidth}{\centering\tiny\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{0.72}
+    \input{tables/slide_tab_expob_chinoy.tex}}}
+\end{table}
+\vspace{-0.4em}
+{\tiny Exposure of whites to non-whites split in two: Black share (cols.\ 1--3) and non-Black non-white share (Hispanic, Asian, other; cols.\ 4--6) of the average white non-Hispanic's county in the respondent's childhood state; the two add up to the exposure of the previous slide. County Black population: NHGIS 1960, SEER 1969--2024. Mean over ages 10--19. Controls: urban share and top-10\% income share of the state at ages 10--19; recession shock at ages 18--25. \% rows: cohort-FE columns only.\par}
+
+\end{frame}
+
+
 % 2026-11-18 (RR): Prolific exposure of whites to non-whites, as the ANES/GSS slides (20t_segregation_regs.R)
 \begin{frame}{Exposure to non-whites and redistribution (Prolific)}
 
@@ -1124,6 +1195,23 @@ Each item: agree strongly, agree somewhat, neither, disagree somewhat, disagree 
 {\tiny Exposure of whites to non-whites: non-white share of the average white non-Hispanic's county in the respondent's home state (grew up in), county data 1960--2024 (Census estimates, NHGIS), mean over ages 10--19 (cols.\ 1--3) or 0--19 (cols.\ 4--6). Controls: urban share and top-10\% income share of the state at ages 10--19; recession shock at ages 18--25 (as on the mixed-marriage slides). Prolific 2025, unweighted. Race FE: 5 groups.\par}
 
 \end{frame}
+
+
+% 2026-11-27 (RR): exposure split into Blacks and non-Black non-whites (analysis_nic/preliminary/macro_drivers/code/20zj_build_expo_black.R, 20zk_expo_black_regs.R)
+\begin{frame}{Exposure to Blacks vs.\ other non-whites (Prolific)}
+
+\begin{table}
+    \centering
+    \setbeamerfont{caption}{size=\footnotesize}
+    \scalebox{0.82}{\parbox{\linewidth}{\centering\tiny\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{0.72}
+    \input{tables/slide_tab_expob_prolific.tex}}}
+\end{table}
+\vspace{-0.4em}
+{\tiny Exposure of whites to non-whites split in two: Black share (cols.\ 1--3) and non-Black non-white share (Hispanic, Asian, other; cols.\ 4--6) of the average white non-Hispanic's county in the respondent's home state; the two add up to the exposure of the previous slide. County Black population: NHGIS 1960, SEER 1969--2024. Mean over ages 10--19. Controls: urban share and top-10\% income share of the state at ages 10--19; recession shock at ages 18--25. \% rows: cohort-FE columns only.\par}
+
+\end{frame}
+
+
 
 % (replaced 2026-11-12 by the slide above)
 % \begin{frame}{Young--old gap: moral traditionalism and redistribution (ANES)}
@@ -1905,6 +1993,22 @@ WVS waves carrying \texttt{E040} (1989--2022), ages 18--79, weighted, SEs cluste
 \end{figure}
 \vspace{-8pt}
 {\tiny ANES VCF0809 (government guarantee of jobs and a good standard of living, 1--7, $+$ = more government), ages 18--79, VCF0009z-weighted, 21 waves 1972--2024. Same exact decomposition as the GSS slide: $\bar s_g\,\Delta m_g + (\bar m_g-\bar M)\,\Delta s_g$. 1972--2024: total $+0.39$; young $+0.28$, middle $+0.16$, old $-0.05$ (composition $\approx -0.03$ in total).\par}
+
+\end{frame}
+
+
+
+% 2026-11-24 (RR): racial attitudes of whites while growing up (Mas--Moretti 2009 / Chetty et al. 2020 measure)
+% (analysis_nic/preliminary/macro_drivers/code/20z_gss_racmar.R)
+\begin{frame}{Racial attitudes while growing up and redistribution (GSS)}
+
+\begin{table}
+    \centering
+    \scalebox{0.79}{\parbox{\linewidth}{\centering\tiny\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{0.72}
+    \input{tables/slide_tab_racmar_gss.tex}}}
+\end{table}
+\vspace{-0.6em}
+{\tiny Support for a ban on interracial marriage: share of whites in the respondent's current census region answering yes to GSS RACMAR (``Do you think there should be laws against marriages between Blacks and whites?''), the measure of Mas and Moretti (2009) used by Chetty et al.\ (2020). Asked 1972--2002; region $\times$ year shares smoothed with a region-specific quadratic, held at the 1972/2002 level outside; mean over ages 10--19 (cols.\ 1--3) or 0--19 (cols.\ 4--6); z-scored. Controls as on the mixed-marriage slides. 4 region clusters.\par}
 
 \end{frame}
 

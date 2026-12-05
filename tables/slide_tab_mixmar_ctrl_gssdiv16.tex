@@ -1,0 +1,42 @@
+      \begin{adjustbox}{max width=\linewidth}
+   \begin{tabular}{lcccccc}
+      \tabularnewline \midrule \midrule
+      Dependent Variable: & \multicolumn{6}{c}{Redistribution (EQWLTH)}\\
+      Window: & \multicolumn{3}{c}{Ages 10--19} & \multicolumn{3}{c}{Ages 0--19} \\ 
+      Spec.:                                   & division$+$yr   & $+$race, coh. & $+$controls   & division$+$yr   & $+$race, coh. & $+$controls \\   
+      Model:                                   & (1)           & (2)           & (3)           & (4)           & (5)           & (6)\\  
+      \midrule
+      \emph{Variables}\\
+      Mixed-marriage rate, ages 10--19 (SD)    & 0.145$^{***}$ & 0.041$^{**}$  & 0.043$^{*}$   &               &               &   \\   
+                                               & (0.022)       & (0.013)       & (0.020)       &               &               &   \\   
+      Mixed-marriage rate, ages 0--19 (SD)     &               &               &               & 0.146$^{***}$ & 0.048$^{***}$ & 0.050$^{**}$\\   
+                                               &               &               &               & (0.022)       & (0.012)       & (0.018)\\   
+      Urban share, ages 10--19 (SD)            &               &               & -0.064$^{**}$ &               &               & -0.065$^{*}$\\   
+                                               &               &               & (0.027)       &               &               & (0.029)\\   
+      Top-10\% income share, ages 10--19 (SD)  &               &               & 0.038         &               &               & 0.029\\   
+                                               &               &               & (0.026)       &               &               & (0.023)\\   
+      Recession shock, ages 18--25 (0/1)       &               &               & -0.051$^{**}$ &               &               & -0.051$^{**}$\\   
+                                               &               &               & (0.021)       &               &               & (0.020)\\   
+      \midrule
+      \emph{Fixed-effects}\\
+      Division at 16                           & Yes           & Yes           & Yes           & Yes           & Yes           & Yes\\  
+      Survey year                              & Yes           & Yes           & Yes           & Yes           & Yes           & Yes\\  
+      Birth year (cohort)                      &               & Yes           & Yes           &               & Yes           & Yes\\  
+      Race/ethnicity                           &               & Yes           & Yes           &               & Yes           & Yes\\  
+      \midrule
+      \emph{Fit statistics}\\
+      Observations                             & 26,912        & 26,912        & 26,912        & 26,912        & 26,912        & 26,912\\  
+      R$^2$                                    & 0.02195       & 0.05245       & 0.05293       & 0.02250       & 0.05256       & 0.05302\\  
+      \midrule \midrule
+      \multicolumn{7}{l}{\emph{Clustered (Division at 16) standard-errors in parentheses}}\\
+      \multicolumn{7}{l}{\emph{Signif. Codes: ***: 0.01, **: 0.05, *: 0.1}}\\
+   \end{tabular}
+      \end{adjustbox}
+\vspace{3pt}\par\centering{\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccccc}
+\multicolumn{1}{l}{\itshape Economic size (significant columns only):} & (1) & (2) & (3) & (4) & (5) & (6)\\
+\midrule
+Per $+1$\,SD of regressor ($\Delta$ outcome, SD) & $+0.145$ & $+0.041$ & -- & $+0.146$ & $+0.048$ & $+0.050$\\
+\quad as \% of the age gradient (cohort FE cols.) & -- & 25\% & -- & -- & 29\% & 30\%\\
+\quad as \% of the young--old gap (cohort FE cols.) & -- & 26\% & -- & -- & 29\% & 29\%\\
+\end{tabular}}

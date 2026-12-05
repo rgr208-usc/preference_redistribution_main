@@ -1,0 +1,42 @@
+      \begin{adjustbox}{max width=\linewidth}
+   \begin{tabular}{lcccccc}
+      \tabularnewline \midrule \midrule
+      Dependent Variable: & \multicolumn{6}{c}{Govt should reduce differences}\\
+      Exposure to: & \multicolumn{3}{c}{Blacks} & \multicolumn{3}{c}{Non-Black non-whites} \\ 
+      Spec.:                                   & state$+$yr    & $+$race, coh. & $+$controls & state$+$yr    & $+$race, coh. & $+$controls \\   
+      Model:                                   & (1)           & (2)           & (3)         & (4)           & (5)           & (6)\\  
+      \midrule
+      \emph{Variables}\\
+      Exposure of whites to Blacks, ages 10--19 (SD)    & 0.525$^{***}$ & -0.045        & -0.036      &               &               &   \\   
+                                               & (0.088)       & (0.047)       & (0.048)     &               &               &   \\   
+      Exposure of whites to non-Black non-whites, ages 10--19 (SD)     &               &               &             & 0.366$^{***}$ & 0.025         & 0.036\\   
+                                               &               &               &             & (0.062)       & (0.020)       & (0.028)\\   
+      Urban share, ages 10--19 (SD)            &               &               & 0.050       &               &               & 0.055\\   
+                                               &               &               & (0.046)     &               &               & (0.048)\\   
+      Top-10\% income share, ages 10--19 (SD)  &               &               & -0.0007     &               &               & -0.016\\   
+                                               &               &               & (0.026)     &               &               & (0.029)\\   
+      Recession shock, ages 18--25 (0/1)       &               &               & -0.029      &               &               & -0.031\\   
+                                               &               &               & (0.026)     &               &               & (0.026)\\   
+      \midrule
+      \emph{Fixed-effects}\\
+      Childhood state                          & Yes           & Yes           & Yes         & Yes           & Yes           & Yes\\  
+      Survey year                              & Yes           & Yes           & Yes         & Yes           & Yes           & Yes\\  
+      Birth year (cohort)                      &               & Yes           & Yes         &               & Yes           & Yes\\  
+      Race/ethnicity                           &               & Yes           & Yes         &               & Yes           & Yes\\  
+      \midrule
+      \emph{Fit statistics}\\
+      Observations                             & 18,836        & 18,836        & 18,836      & 18,836        & 18,836        & 18,836\\  
+      R$^2$                                    & 0.02645       & 0.07579       & 0.07593     & 0.03620       & 0.07576       & 0.07594\\  
+      \midrule \midrule
+      \multicolumn{7}{l}{\emph{Clustered (Childhood state) standard-errors in parentheses}}\\
+      \multicolumn{7}{l}{\emph{Signif. Codes: ***: 0.01, **: 0.05, *: 0.1}}\\
+   \end{tabular}
+      \end{adjustbox}
+\vspace{3pt}\par\centering{\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccccc}
+\multicolumn{1}{l}{\itshape Economic size (significant columns only):} & (1) & (2) & (3) & (4) & (5) & (6)\\
+\midrule
+Per $+1$\,SD of regressor ($\Delta$ outcome, SD) & $+0.525$ & -- & -- & $+0.366$ & -- & --\\
+\quad as \% of the age gradient (cohort FE cols.) & -- & -- & -- & -- & -- & --\\
+\quad as \% of the young--old gap (cohort FE cols.) & -- & -- & -- & -- & -- & --\\
+\end{tabular}}
